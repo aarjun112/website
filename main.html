@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Campus-Pulse</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+<div class="main">
+  <div class="navbar">
+    <div class="icon">
+      <h2 class="logo">Campus-Pulse</h2>
+    </div>
+
+    <div class="menu">
+      <ul>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">SERVICE</a></li>
+        <li><a href="#feedback">FEEDBACK</a></li>
+        <li><a href="#contact">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <div class="search">
+      <input class="srch" type="search" placeholder="Type To text" />
+      <button class="btn">Find</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <h1>Web Helper & <br />Finder</h1>
+    <p class="par">
+      We are here to support your academic and social journey within your campus.<br />
+      Get connected and make the most out of your experience!
+    </p>
+
+    <div>
+      <button class="cn" onclick="showForm('signup')">Be Family</button>
+    </div>
+
+    <div class="form-container">
+      <!-- Login Form -->
+      <form id="login-form" class="form" method="POST" action="login.php">
+        <h2>Login Here</h2>
+        <input type="email" name="email" placeholder="Enter Email Here" required />
+        <input type="password" name="password" placeholder="Enter Password Here" required />
+        <button class="btnn" type="submit">Login</button>
+        <p class="link">Don't have an account?<br /><a href="#" onclick="showForm('signup')">Sign up</a> here</p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signup-form" class="form" method="POST" action="signup.php" style="display: none;">
+        <h2>Sign Up Here</h2>
+        <input type="text" name="fullname" placeholder="Enter Full Name" required />
+        <input type="email" name="email" placeholder="Enter Email Here" required />
+        <input type="password" name="password" placeholder="Enter Password Here" required />
+        <input type="password" name="confirm_password" placeholder="Confirm Password" required />
+        <button class="btnn" type="submit">Sign Up</button>
+        <p class="link">Already have an account?<br /><a href="#" onclick="showForm('login')">Login</a> here</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Feedback Section -->
+<div id="feedback" class="feedback-section">
+  <h2 class="feedback-title">What Our Users Say</h2>
+  <div class="feedback-container">
+    <div class="feedback-card">
+      <div class="user-info">
+        <img src="images/img1.png" alt="User Photo" />
+        <span class="username">Aayush Bista</span>
+      </div>
+      <p>🌟 “Campus-Pulse made it so easy to stay updated with all my campus events and clubs. It’s like having a mini campus in my pocket!” 📱</p>
+    </div>
+
+    <div class="feedback-card">
+      <div class="user-info">
+        <img src="images/img2.png" alt="User Photo" />
+        <span class="username">Prerana Thapa</span>
+      </div>
+      <p>💬 “I was struggling to find group study partners, but through this site, I found classmates who are now friends too!” 🤗📚</p>
+    </div>
+
+    <div class="feedback-card">
+      <div class="user-info">
+        <img src="images/img3.png" alt="User Photo" />
+        <span class="username">Anish K.C.</span>
+      </div>
+      <p>🚀 “Such a smooth and clean design! Everything loads fast, and I get my information in just a few clicks. Highly recommended!” 👍</p>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Us Section -->
+<div id="contact" class="contact-section">
+  <h2 class="contact-title">Contact Us</h2>
+  <div class="contact-container">
+
+    <div class="contact-card">
+      <h3>📍 Address</h3>
+      <p>Campus-Pulse HQ<br>Mid-Baneshwor, Kathmandu, Nepal</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>📞 Phone</h3>
+      <p>+977-9812345678<br>+977-9808765432</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>📧 Email</h3>
+      <p>support@campuspulse.com<br>info@campuspulse.com</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>🌐 Social Media</h3>
+      <div class="social-icons">
+        <a href="#"><img src="icons/facebook.png" alt="Facebook" /></a>
+        <a href="#"><img src="icons/instagram.png" alt="Instagram" /></a>
+        <a href="#"><img src="icons/twitter.png" alt="Twitter/X" /></a>
+        <a href="#"><img src="icons/github.png" alt="GitHub" /></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function showForm(formType) {
+    const login = document.getElementById("login-form");
+    const signup = document.getElementById("signup-form");
+    if (formType === 'login') {
+      login.style.display = 'block';
+      signup.style.display = 'none';
+    } else {
+      login.style.display = 'none';
+      signup.style.display = 'block';
+    }
+  }
+</script>
+
+</body>
+</html>
